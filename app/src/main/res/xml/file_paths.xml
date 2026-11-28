@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- Share ke liye DONO chahiye: files-path (app filesDir — yahan output
+         banti hai) AUR external-files-path. Sirf ek hone par Share fail hota hai
+         (AI Video Editor v1.0 ka bug: files-path missing tha). -->
+    <files-path name="files" path="." />
+    <external-files-path name="shared" path="." />
+    <cache-path name="cache" path="." />
+</paths>
