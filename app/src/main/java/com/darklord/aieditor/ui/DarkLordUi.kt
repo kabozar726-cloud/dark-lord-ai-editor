@@ -216,16 +216,16 @@ private fun HomeScreen(viewModel: DarkLordViewModel, onPickVideo: () -> Unit) {
         StepperRow(
             label = "Moments",
             value = "${viewModel.momentCount}",
-            onMinus = { viewModel.setMomentCount(viewModel.momentCount - 1) },
-            onPlus = { viewModel.setMomentCount(viewModel.momentCount + 1) },
+            onMinus = { viewModel.updateMomentCount(viewModel.momentCount - 1) },
+            onPlus = { viewModel.updateMomentCount(viewModel.momentCount + 1) },
             enabled = !viewModel.isBusy
         )
         Spacer(modifier = Modifier.height(8.dp))
         StepperRow(
             label = "Har moment ki length",
             value = "${viewModel.momentLengthSec} sec",
-            onMinus = { viewModel.setMomentLengthSec(viewModel.momentLengthSec - 5) },
-            onPlus = { viewModel.setMomentLengthSec(viewModel.momentLengthSec + 5) },
+            onMinus = { viewModel.updateMomentLengthSec(viewModel.momentLengthSec - 5) },
+            onPlus = { viewModel.updateMomentLengthSec(viewModel.momentLengthSec + 5) },
             enabled = !viewModel.isBusy
         )
         Spacer(modifier = Modifier.height(16.dp))
