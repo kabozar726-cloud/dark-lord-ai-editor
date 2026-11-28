@@ -84,7 +84,7 @@ object AssetHelper {
     /**
      * Write text to a .txt file for drawtext textfile=.
      * Apostrophes in drawtext=text='...' render EMPTY (the commonly suggested
-     * ''' escape parses but shows nothing) — textfile is the only safe way.
+     * '\'' escape parses but shows nothing) — textfile is the only safe way.
      */
     fun writeTextFile(context: Context, name: String, text: String): File? {
         return try {
